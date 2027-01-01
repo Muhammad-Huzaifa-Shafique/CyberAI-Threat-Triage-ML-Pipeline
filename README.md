@@ -1,12 +1,12 @@
 # CyberAI: Threat Triage ML Pipeline
 
-CyberAI is a Python tool that helps you decide quickly whether a **link**, **email**, or **PDF** looks safe. It runs several security checks at once and gives a plain verdict (**Clean**, **Suspicious**, or **Malware**) along with the reasons behind it.
+CyberAI is a Python tool that helps you decide quickly whether a **link** or **email** looks safe, and pulls the links out of a **PDF**. It runs several security checks at once and gives a plain verdict (**Clean**, **Suspicious**, or **Malware**) along with the reasons behind it.
 
 Use it from the command line or in a small web page on your own computer. It can also save your results as a PDF report.
 
 ## What this repository shows
 
-This repository holds the rule-based triage tool. It scores a link, an email or a PDF with fixed points, lists the reasons behind the verdict, and saves each result to a local database. Its point values are set by hand, and its accuracy has not been measured.
+This repository holds the rule-based triage tool. It scores a link or an email with fixed points, lists the reasons behind the verdict, and saves each result to a local database. From a PDF it only extracts the links. Its point values are set by hand, and its accuracy has not been measured.
 
 CyberAI is larger than this tool. The wider project adds a machine-learning scoring pipeline (logistic regression, Isolation Forest, an elastic-net risk score, a drift monitor and a human-review queue) and an offline-first chat assistant that answers from a local cache and shows its evidence. That source is not published here yet. [ARCHITECTURE.md](ARCHITECTURE.md) explains how those parts work, with excerpts from the real code, a list of what is not measured and a list of known issues. Interactive explainers are on the [portfolio page](https://muhammad-huzaifa-shafique.github.io/cyberai.html).
 

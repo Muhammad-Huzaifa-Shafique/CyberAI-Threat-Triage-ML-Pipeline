@@ -10,7 +10,7 @@ Interactive explainers for the same rules are on the [CyberAI page](https://muha
 
 | Part | What it does | Where |
 |---|---|---|
-| Triage tool | Scores a link, an email or a PDF with fixed points and lists the reasons | `CyberAI.py` in this repository |
+| Triage tool | Scores a link or an email with fixed points and lists the reasons; extracts the links from a PDF | `CyberAI.py` in this repository |
 | Scoring pipeline | Builds features, scores indicators with a classifier, an outlier detector and a risk regression, watches for drift, and queues unsure cases for a person | `CyberAI.py` in the working copy (a larger file than the one here) |
 | Chat assistant | Answers questions from a local cache and shows its evidence | `CyberAI_chat.py` and `app_chat.py` |
 | Earlier triage tool | Can be called by the pipeline as an optional second opinion | `threat_triage.py` |
